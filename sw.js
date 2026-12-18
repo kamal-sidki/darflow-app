@@ -1,8 +1,8 @@
 
-const cacheName = "darflow:/darflow-app/:1797612810893";
+const cacheName = "darflow:/darflow-app/:1797613867327";
 const cachePrefix = "darflow:/darflow-app/:";
 const base = "/darflow-app/";
-const assets = ["/darflow-app/index.html","/darflow-app/manifest.webmanifest","/darflow-app/darflow.svg","/darflow-app/icon-192.png","/darflow-app/icon-512.png","/darflow-app/media/inter.woff2","/darflow-app/media/market.jpg","/darflow-app/media/harira.jpg","/darflow-app/media/tajine.jpg","/darflow-app/media/lunchbox.jpg","/darflow-app/assets/index-BbWUO439.css","/darflow-app/assets/index-DaPt1oNO.js"];
+const assets = ["/darflow-app/index.html","/darflow-app/manifest.webmanifest","/darflow-app/darflow.svg","/darflow-app/icon-192.png","/darflow-app/icon-512.png","/darflow-app/media/inter.woff2","/darflow-app/media/market.jpg","/darflow-app/media/harira.jpg","/darflow-app/media/tajine.jpg","/darflow-app/media/lunchbox.jpg","/darflow-app/assets/index-iNpRRYUi.css","/darflow-app/assets/index-q82a4PDe.js","/darflow-app/assets/dist-C17TRg1Q.js"];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache =>
